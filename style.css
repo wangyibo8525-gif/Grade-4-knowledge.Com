@@ -1,0 +1,31 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Noto Sans Thai',sans-serif}
+body{background:#f0f4f8;color:#333;min-height:100vh;padding:1rem}
+
+.header{text-align:center;margin-bottom:1.5rem}
+.header h1{font-size:1.8rem;color:#2c3e50;margin-bottom:.3rem}
+.header p{color:#666;font-size:1rem}
+
+.book{max-width:700px;margin:0 auto;background:white;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,0.1);overflow:hidden;position:relative;min-height:400px}
+.page{width:100%;padding:1.5rem;position:absolute;top:0;left:0;opacity:0;transform:translateX(20px);transition:all .3s ease;pointer-events:none}
+.page.active{opacity:1;transform:translateX(0);pointer-events:all}
+
+.page-title{display:flex;align-items:center;gap:.8rem;margin-bottom:1.2rem;padding-bottom:.8rem;border-bottom:1px solid #eee}
+.page-title span{background:#e74c3c;color:white;padding:.3rem .7rem;border-radius:20px;font-size:.85rem}
+.page-title h2{font-size:1.4rem;color:#2c3e50}
+
+.content h3{font-size:1.2rem;color:#3498db;margin:1rem 0 .6rem}
+.content ul{padding-left:1.5rem;margin-bottom:.8rem}
+.content li{margin-bottom:.4rem;line-height:1.6}
+.content p{line-height:1.7;color:#555}
+
+.nav{max-width:700px;margin:1.5rem auto 0;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.nav button{padding:.7rem 1.2rem;border:none;border-radius:8px;background:#3498db;color:white;font-size:1rem;cursor:pointer;transition:.2s}
+.nav button:disabled{background:#bdc3c7;cursor:not-allowed}
+.nav button:hover:not(:disabled){background:#2980b9}
+.nav span{font-weight:600;color:#2c3e50}
+
+@media(max-width:500px){
+  .header h1{font-size:1.5rem}
+  .page{padding:1.2rem}
+  .nav{justify-content:center}
+}
