@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สมุด ป.4 - สังคมศึกษา & ประวัติศาสตร์</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<audio id="pageSound" preload="auto">
+  <source src="https://assets.mixkit.co/sfx/preview/mixkit-page-turn-over-1361.mp3" type="audio/mpeg">
+
+
+<header class="header">
+  <h1>📘 สมุด ป.4</h1>
+  <p>วิชาสังคมศึกษา ศาสนา และวัฒนธรรม</p>
+</header>
+
+<div class="book">
+  <!-- หน้า 1: สังคมศึกษา -->
+  <div class="page active" id="page1">
+    <div class="page-title">
+      <span>หน้า 1</span>
+      <h2>📚 สังคมศึกษา</h2>
+    </div>
+    <div class="content">
+      <h3>หน้าที่ของพลเมืองดี</h3>
+      <ul>
+        <li>รักชาติ ศาสนา พระมหากษัตริย์</li>
+        <li>เคารพกฎหมายและระเบียบข้อบังคับ</li>
+        <li>ช่วยเหลือผู้อื่นและอยู่ร่วมกันอย่างสันติ</li>
+        <li>รักษาทรัพย์สินสาธารณะและความสะอาด</li>
+      </ul>
+
+      <h3>ท้องถิ่นของเรา</h3>
+      <p>ท้องถิ่นคือที่ที่เราอาศัยอยู่ มีประเพณี ภูมิปัญญา และสถานที่สำคัญที่เป็นเอกลักษณ์ เราควรช่วยกันรักษาไว้ครับ</p>
+    </div>
+  </div>
+
+  <!-- หน้า 2: ประวัติศาสตร์ -->
+  <div class="page" id="page2">
+    <div class="page-title">
+      <span>หน้า 2</span>
+      <h2>⏳ ประวัติศาสตร์</h2>
+    </div>
+    <div class="content">
+      <h3>ความเป็นมาของท้องถิ่น</h3>
+      <p>ท้องถิ่นของเรามีเรื่องราวมาอย่างยาวนาน ตั้งแต่อดีตจนถึงปัจจุบัน ทั้งชื่อท้องถิ่น สถานที่ และบุคคลสำคัญ</p>
+
+      <h3>สถานที่สำคัญ</h3>
+      <ul>
+        <li>วัดและโบราณสถาน</li>
+        <li>อนุสาวรีย์และแหล่งเรียนรู้</li>
+        <li>แหล่งวัฒนธรรมประเพณี</li>
+      </ul>
+
+      <h3>บุคคลสำคัญ</h3>
+      <p>ผู้ที่ทำคุณประโยชน์และสร้างชื่อเสียงให้กับท้องถิ่น เป็นแบบอย่างที่ดีของเรา</p>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <button id="prev" onclick="goPrev()" disabled>⬅️ หน้าก่อน</button>
+  <span id="indicator">1 / 2</span>
+  <button id="next" onclick="goNext()">หน้าถัดไป ➡️</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
